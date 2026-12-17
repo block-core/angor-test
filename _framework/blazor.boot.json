@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "Angor.Client",
   "resources": {
-    "hash": "sha256-V4owT5YanNR7sXCC/LHD5RY3xXeHbNG4cnAVFAuzVXg=",
+    "hash": "sha256-8F6cF1rRH84yHGywH0Is/6cvF7yDnQYhtjv9+Z2EagY=",
     "jsModuleNative": {
       "dotnet.native.js": "sha256-Uc+HxggmSGuU1CkPjbVFhBiqRQ6cUsH1lnQ1keONjkE="
     },
@@ -20,8 +20,8 @@
     "assembly": {
       "AngleSharp.Css.wasm": "sha256-TiZrcr0yH8K0masJuf+z5YuZe9KZTPtd5ONu+0C/1WA=",
       "AngleSharp.wasm": "sha256-3dqOqtDOE8bi+zFvCRy6115uw5heuMZz3hewu+LTZ9g=",
-      "Angor.Client.wasm": "sha256-61cMuQN7S8IjoQ/JGgF4npvfriPIpNsk7tp0lbedwhs=",
-      "Angor.Shared.wasm": "sha256-LXbk3st1uBgUYhdLpyhKqTBOk+DxNIYleLilLUE84g8=",
+      "Angor.Client.wasm": "sha256-rD9HKcTdfi5dvLXI7guvP66hHO3VL08ZRBRFtUBKSP0=",
+      "Angor.Shared.wasm": "sha256-kNjwMIanP0M6QhUttznvMN0VPAloyfLcbnN0xB8bZ3E=",
       "BTCPayServer.Lightning.Common.wasm": "sha256-3ht/jDgulj+4GATsFvJ6y2o//Bm9+iud/IXVqkTI8WY=",
       "Blazored.LocalStorage.wasm": "sha256-FpAhVpaw9UJbej/kZuE9tEhHu6MMEafaUZ/Hv8zf8nk=",
       "Blazored.SessionStorage.wasm": "sha256-x8zBB38BXRFsGDzpctQK9nTXDUZu+WE+vsdKFVpik74=",
